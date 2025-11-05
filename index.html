@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Journal</h1>
+            <button class="private-btn" id="privateBtn">🔒 Private Thoughts</button>
+        </header>
+
+        <div class="page" id="generalPage">
+            <div class="page-header">
+                <h2>General Thoughts</h2>
+            </div>
+            <div class="input-section">
+                <textarea id="generalInput" placeholder="Write your thoughts here..." rows="3"></textarea>
+                <button class="add-btn" id="generalAddBtn">Add Note</button>
+            </div>
+            <div class="notes-container" id="generalNotes"></div>
+        </div>
+
+        <div class="page hidden" id="privatePage">
+            <div class="page-header">
+                <h2>Private Thoughts</h2>
+                <button class="logout-btn" id="logoutBtn">Logout</button>
+            </div>
+            <div class="input-section">
+                <textarea id="privateInput" placeholder="Write your private thoughts here..." rows="3"></textarea>
+                <button class="add-btn" id="privateAddBtn">Add Note</button>
+            </div>
+            <div class="notes-container" id="privateNotes"></div>
+        </div>
+
+        <div class="modal hidden" id="passwordModal">
+            <div class="modal-content">
+                <h3 id="modalTitle">Set Password</h3>
+                <p id="modalDescription">Create a password to protect your private thoughts</p>
+                <input type="password" id="passwordInput" placeholder="Enter password">
+                <div class="modal-buttons">
+                    <button class="modal-btn save-btn" id="savePasswordBtn">Enter Password</button>
+                    <button class="modal-btn cancel-btn" id="cancelBtn">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
